@@ -1,0 +1,1 @@
+"""LoadPilot dashboard helpers."""
